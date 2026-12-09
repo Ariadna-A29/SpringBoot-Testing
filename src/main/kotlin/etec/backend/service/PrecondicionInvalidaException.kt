@@ -1,4 +1,4 @@
-package etec.Backend.service
+package etec.backend.service
 
 class PrecondicionInvalidaException(
     mensaje: String

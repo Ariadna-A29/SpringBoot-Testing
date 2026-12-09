@@ -1,5 +1,7 @@
-package etec.Backend.service
+package etec.backend.service
 
+import etec.backend.service.Item
+import etec.backend.service.OrdenDeCompra
 import io.kotest.core.spec.style.BehaviorSpec
 import io.kotest.matchers.shouldBe
 

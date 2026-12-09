@@ -1,4 +1,4 @@
-package etec.Backend.dto
+package etec.backend.dto
 
 data class ErrorResponseDto(
     val error: String

@@ -1,7 +1,7 @@
-package etec.Backend.controller
+package etec.backend.controller
 
-import etec.Backend.dto.DescuentoResponseDto
-import etec.Backend.service.CalculadoraDeDescuentosService
+import etec.backend.dto.DescuentoResponseDto
+import etec.backend.service.CalculadoraDeDescuentosService
 import org.springframework.http.ResponseEntity
 import org.springframework.web.bind.annotation.GetMapping
 import org.springframework.web.bind.annotation.RequestMapping

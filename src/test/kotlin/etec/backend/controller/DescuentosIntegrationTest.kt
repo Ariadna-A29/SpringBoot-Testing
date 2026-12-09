@@ -1,4 +1,4 @@
-package etec.Backend.controller
+package etec.backend.controller
 
 import io.kotest.core.spec.style.BehaviorSpec
 //import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc

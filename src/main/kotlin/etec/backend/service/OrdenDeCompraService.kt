@@ -1,4 +1,4 @@
-package etec.Backend.service
+package etec.backend.service
 
 data class Item(val nombre: String, val precio: Int)
 
